@@ -143,7 +143,8 @@ body{display:grid;place-items:center;overflow:hidden;font-family:VT323,Arial,Hel
 #clickCounter { left: 61%; right: 31.8%; }
 #timer { left: 78%; right: 10%; }
 #hitbox{position:absolute;z-index:10;left:13%;top:34%;width:78%;height:49%;background:transparent;border:0;padding:0;margin:0;cursor:pointer;touch-action:manipulation;-webkit-tap-highlight-color:transparent}
-#hitbox:focus-visible{outline:2px dashed #fff;outline-offset:-6px}
+#hitbox:focus{outline:none}
+#app:has(#hitbox:focus-visible) #clickCounter{text-decoration:underline;text-decoration-color:#aaaaff;text-underline-offset:.15em}
 #earlyFailArt{position:absolute;inset:0;width:100%;height:104%;z-index:11;pointer-events:none;display:none}
 #earlyFailButton{position:absolute;left:23%;top:83.4%;width:54.4%;height:10.1%;z-index:12;border:0;background:transparent;cursor:pointer;display:none;touch-action:manipulation}
 #earlyFailButton:focus-visible{outline:2px dashed #fff}
